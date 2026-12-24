@@ -1,6 +1,7 @@
 import textwrap
 
-from MyApp.controllers import Deposito, Saque
+from MyApp.controllers.Deposito import Deposito
+from MyApp.controllers.Saque import Saque
 from MyApp.models.Conta_corrente import ContaCorrente
 from MyApp.models.Pessoa_fisica import PessoaFisica
 

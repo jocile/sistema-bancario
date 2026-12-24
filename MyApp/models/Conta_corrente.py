@@ -1,4 +1,4 @@
-from MyApp.controllers import Saque
+from MyApp.controllers.Saque import Saque
 from MyApp.models.Conta import Conta
 
 

@@ -1,4 +1,4 @@
-from MyApp.models import Historico
+from MyApp.models.Historico import Historico
 
 
 class Conta:

@@ -69,7 +69,7 @@ def criar_conta(agencia, contas, usuarios):
         if usuario["cpf"] == cpf :
             numero_conta = len(contas) + 1
             contas.append({"agencia": agencia, "numero_conta": numero_conta, "usuario": usuario})
-            print(f"A conta de {usuario["nome"]} foi criada!")
+            print(f"A conta de {usuario['nome']} foi criada!")
             return
     print("Usuário não cadastrado com esse CPF!")
 

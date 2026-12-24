@@ -23,10 +23,9 @@ class Saque(Transacao):
         Returns:
             bool: True se o saque foi realizado com sucesso, False caso contrário.
         """
-        if self._valor > conta.saldo:
-            print("Saldo insuficiente para realizar o saque.")
-            return False
+        sucesso_transacao = conta.sacar(self.valor)
 
-        conta.saldo -= self._valor
-        print(f"Saque de R${self._valor:.2f} realizado com sucesso.")
-        return True
+        if sucesso_transacao:
+            conta.historico.adicionar_transacao(self)
+            return True
+        return False
